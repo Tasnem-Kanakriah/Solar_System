@@ -1,0 +1,135 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+}
+html, body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #000;
+    /* background: radial-gradient(rgb(92, 92, 92), rgb(51, 51, 51) , black); */
+}
+.sun {
+    width: 80px;
+    height: 80px;
+    background: radial-gradient(ellipse at center, #f9a71b, #fab719, #fdcd16);
+}
+.orbit {
+    border: dashed 2px white;
+}
+.sun, .orbit, .rotate, .planet {
+    border-radius: 50%;
+}
+.planet {
+    position: absolute;
+    top: 50%;
+    left: 0;
+}
+.orbit_1, .rotate_1 {
+    width: 180px;
+    height: 180px;
+}
+.rotate_1 {
+    animation: rotation 4s infinite linear;
+}
+.mercury {
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(#6e6a6d, #b2b0b2, #b9b8b9);
+}
+.orbit_2, .rotate_2 {
+    width: 280px;
+    height: 280px;
+}
+.rotate_2 {
+    animation: rotation 8s infinite linear;
+}
+.venus {
+    width: 30px;
+    height: 30px;
+    background: radial-gradient(#b39022, #f1ca3b, #f2cb38);
+}
+.orbit_3, .rotate_3 {
+    width: 380px;
+    height: 380px;
+}
+.rotate_3 {
+    animation: rotation 14s infinite linear;
+}
+.earth {
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(#31937f, #358eb2, #388acf);
+}
+.orbit_4, .rotate_4 {
+    width: 480px;
+    height: 480px;
+}
+.rotate_4 {
+    animation: rotation 18s infinite linear;
+}
+.mars {
+    width: 50px;
+    height: 50px;
+    background: radial-gradient(#ca545b, #d06162, #e16b6e);
+}
+.orbit_5, .rotate_5 {
+    width: 580px;
+    height: 580px;
+}
+.rotate_5 {
+    animation: rotation 22s infinite linear;
+}
+.jupiter {
+    width: 55px;
+    height: 55px;
+    background: radial-gradient(#c88c54, #c28149, #ce9962);
+}
+.orbit_6, .rotate_6 {
+    width: 680px;
+    height: 680px;
+}
+.rotate_6 {
+    animation: rotation 26s infinite linear;
+}
+.saturn {
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(#d2b763, #dfce86, #e3d491);
+}
+.orbit_7, .rotate_7 {
+    width: 780px;
+    height: 780px;
+}
+.rotate_7 {
+    animation: rotation 30s infinite linear;
+}
+.uranus {
+    width: 65px;
+    height: 65px;
+    background: radial-gradient(#51b4cd, #69cde4, #79def5);
+}
+.orbit_8, .rotate_8 {
+    width: 880px;
+    height: 880px;
+}
+.rotate_8 {
+    animation: rotation 34s infinite linear;
+}
+.neptune {
+    width: 75px;
+    height: 75px;
+    background: radial-gradient(#3351c2, #4060df, #4c6bf8);
+}
+
+@keyframes rotation {
+    to {
+        rotate: 1turn;
+    }
+}
